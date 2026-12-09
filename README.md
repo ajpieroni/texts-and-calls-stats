@@ -47,7 +47,7 @@ Your Mac usually only has recent calls (often about a year and a half), not your
 ## 4. Get the scripts
 
 ```bash
-git clone <this repo's URL> ~/texts-and-calls-stats
+git clone https://github.com/ajpieroni/texts-and-calls-stats.git ~/texts-and-calls-stats
 cd ~/texts-and-calls-stats
 ```
 
