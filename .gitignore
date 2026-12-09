@@ -1,0 +1,7 @@
+# Personal data: never commit
+imessage_export/
+callhistory/
+*.storedata*
+*.csv
+__pycache__/
+.DS_Store
